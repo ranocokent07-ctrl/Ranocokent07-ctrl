@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<style>
+body {
+  background-color: lightblue;
+  color: black;
+  font-family: Arial;
+}
+</style>
+</head>
+<body>
+
+<h1>Kent Ranoco</h1>
+
+<p>I am a first-year BSTCM student. I enjoy writing and learning new things.</p>
+
+<h2>My Skills and Education</h2>
+<ul>
+<li>Writing</li>
+<li>Communication</li>
+<li>Creativity</li>
+<li>First-Year BSTCM Student</li>
+</ul>
+
+<a href="https://www.facebook.com/kent.ranoco.37">My Facebook</a>
+
+</body>
+</html>
